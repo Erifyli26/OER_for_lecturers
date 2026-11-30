@@ -29,13 +29,11 @@ parts:
       - file: 3c.example.md
       - file: 3d.apply_it.md
 
-  - caption: Licenses and Attribution
+#  - caption: Licenses and Attribution
 
+# - caption: Creating OER
 
-  - caption: Creating OER
-
-
-  - caption: Sharing and Publishing
+#  - caption: Sharing and Publishing
 
   - caption: Conclusion
     chapters: 

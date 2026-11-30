@@ -8,26 +8,25 @@ parts:
     chapters: 
     - file: 0.welcome.md
       
-  - caption: Why OER
-    sections:
-    - file: 1.Why_OER/1a.intro_scenario.md
-    - file: 1.Why_OER/1b.content.md
-    - file: 1.Why_OER/1c.example.md
-    - file: 1.Why_OER/1d.apply_it.md
-      
-  - caption: Finding OER 
+  - caption: Chapters
     chapters:
+    - file: 1.Why_OER/1a.intro_scenario.md
+      sections:
+      - file: 1.Why_OER/1b.content.md
+      - file: 1.Why_OER/1c.example.md
+      - file: 1.Why_OER/1d.apply_it.md
+      
     - file: 2.Finding_OER/2a.intro_scenario.md
-    - file: 2.Finding_OER/2b.content.md
-    - file: 2.Finding_OER/2c.example.md
-    - file: 2.Finding_OER/2d.apply_it.md
+      sections:
+      - file: 2.Finding_OER/2b.content.md
+      - file: 2.Finding_OER/2c.example.md
+      - file: 2.Finding_OER/2d.apply_it.md
 
-  - caption: Evaluating OER
-    chapters: 
     - file: 3.Evaluating_OER/3a.intro_scenario.md
-    - file: 3.Evaluating_OER/3b.content.md
-    - file: 3.Evaluating_OER/3c.example.md
-    - file: 3.Evaluating_OER/3d.apply_it.md
+      sections:
+      - file: 3.Evaluating_OER/3b.content.md
+      - file: 3.Evaluating_OER/3c.example.md
+      - file: 3.Evaluating_OER/3d.apply_it.md
 
 #  - caption: Licenses and Attribution
 

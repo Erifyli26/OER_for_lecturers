@@ -8,35 +8,38 @@ parts:
     chapters: 
     - file: 0.welcome.md
       
-  - caption: 1.Why OER
+  - caption: Why OER
     chapters:
-      sections:
       - file: 1a.intro_scenario.md
-      - file: exercises/002.md
-      - file: exercises/003.md
-      - file: exercises/004.md
-      - file: exercises/005.md
-      - file: exercises/005a.md
-      - file: exercises/006.md
-      - file: exercises/summary
-    - file: syntax_exercises.md
-      sections:
-      - file: syntax_exercises/007.md
-      - file: syntax_exercises/008.md
-      - file: syntax_exercises/009.md
-      - file: syntax_exercises/010.md
-      - file: syntax_exercises/011.md
-      - file: syntax_exercises/012.md
-      - file: syntax_exercises/013.md
-    - file: extensions.md
-      sections:
-      - file: exercises/007.md
-      - file: extension_exercises/017.md
-      - file: extension_exercises/014.md
-      - file: extension_exercises/015.md
-      - file: extension_exercises/016.md
-  - caption: Miscellaneous
+      - file: 1b.content.md
+      - file: 1c.example.md
+      - file: 1d.apply_it.md
+      
+  - caption: Finding OER 
     chapters:
-    - file: references.md
-    - file: changelog.md
-    - file: credits.md
+      - file: 2a.intro_scenario.md
+      - file: 2b.content.md
+      - file: 2c.example.md
+      - file: 2d.apply_it.md
+
+  - caption: Evaluating OER
+    chapters: 
+      - file: 3a.intro_scenario.md
+      - file: 3b.content.md
+      - file: 3c.example.md
+      - file: 3d.apply_it.md
+
+  - caption: Licenses and Attribution
+
+
+  - caption: Creating OER
+
+
+  - caption: Sharing and Publishing
+
+  - caption: Conclusion
+    chapters: 
+      - file: closing_remarks.md
+      - file: references.md
+      - file: credits.md
+  
